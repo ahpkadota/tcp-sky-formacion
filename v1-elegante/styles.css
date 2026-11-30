@@ -66,7 +66,10 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 
 /* ----- Header ----- */
 .header { position: fixed; inset: 0 0 auto; z-index: 100; height: var(--header-h); transition: background .3s, box-shadow .3s; color: var(--white); padding-top: env(safe-area-inset-top, 0px); }
-.header.is-scrolled, body.nav-open .header { background: rgba(11,31,58,.96); backdrop-filter: blur(10px); box-shadow: 0 6px 24px -12px rgba(0,0,0,.5); }
+/* Background + blur live on a pseudo-element: a backdrop-filter on .header itself
+   would become the containing block for the fixed mobile nav and collapse it. */
+.header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(11,31,58,.96); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 6px 24px -12px rgba(0,0,0,.5); opacity: 0; transition: opacity .3s; }
+.header.is-scrolled::before, body.nav-open .header::before { opacity: 1; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; }
 .logo { display: inline-flex; align-items: center; gap: .55rem; text-decoration: none; font-family: var(--serif); font-size: 1.3rem; font-weight: 600; }
 .logo svg { width: 26px; height: 26px; fill: var(--gold); transform: rotate(45deg); }
