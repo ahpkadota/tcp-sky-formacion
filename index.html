@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <title>TCP Sky Formación · Elige una versión</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: #f4f5f7; color: #111; padding: 48px 20px; }
+    main { max-width: 1040px; margin: 0 auto; }
+    h1 { font-size: clamp(1.6rem, 1.2rem + 2vw, 2.4rem); margin: 0 0 .3em; letter-spacing: -.02em; }
+    .brand { width: 110px; height: auto; display: block; margin-bottom: 20px; }
+    p.sub { color: #555; margin: 0 0 32px; }
+    .grid { display: grid; gap: 20px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+    a.card { display: block; text-decoration: none; color: inherit; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 10px 30px -18px rgba(0,0,0,.35); transition: transform .2s, box-shadow .2s; }
+    a.card:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -20px rgba(0,0,0,.4); }
+    .swatch { height: 140px; display: flex; align-items: flex-end; padding: 18px; font-size: 1.4rem; font-weight: 700; }
+    .v1 .swatch { background: radial-gradient(circle at 80% 10%, #1d3660, #0b1f3a); color: #c9a45c; font-family: Georgia, serif; font-style: italic; }
+    .v2 .swatch { background: linear-gradient(160deg, #2563eb, #22d3ee); color: #fff; }
+    .v3 .swatch { background: #f2efe8; color: #111; border-bottom: 2px solid #111; font-family: ui-monospace, Consolas, monospace; }
+    .v3 .swatch span { background: #e63b2e; color: #fff; padding: 0 .3em; }
+    .body { padding: 18px; }
+    .body h2 { margin: 0 0 6px; font-size: 1.1rem; }
+    .body p { margin: 0; color: #555; font-size: .92rem; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="brand" src="assets/logo-title.png" alt="TCP Sky Formación" width="327" height="640">
+    <h1>Landing page · 3 versiones</h1>
+    <p class="sub">Tres propuestas de diseño con el mismo contenido. Pulsa para abrir cada versión.</p>
+    <div class="grid">
+      <a class="card v1" href="v1-elegante/index.html">
+        <div class="swatch">Elegante</div>
+        <div class="body"><h2>V1 · Elegante</h2><p>Azul marino, dorado y crema. Tipografía serif, estilo premium e institucional.</p></div>
+      </a>
+      <a class="card v2" href="v2-cielo/index.html">
+        <div class="swatch">Cielo ✈</div>
+        <div class="body"><h2>V2 · Cielo</h2><p>Degradado de cielo, tarjetas redondeadas y acento coral. Moderna, cercana y juvenil.</p></div>
+      </a>
+      <a class="card v3" href="v3-embarque/index.html">
+        <div class="swatch"><span>TCP</span>&nbsp;Embarque</div>
+        <div class="body"><h2>V3 · Embarque</h2><p>Estilo editorial inspirado en tarjetas de embarque y paneles de salidas.</p></div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
